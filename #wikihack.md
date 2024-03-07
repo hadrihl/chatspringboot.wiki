@@ -38,4 +38,21 @@ public class ChatspringbootApplication extends SpringBootServletInitializer {
 }
 ```
 
+### Config application.properties
+
+```conf
+spring.datasource.url=jdbc:mysql://localhost:3306/kais
+spring.datasource.username=root
+spring.datasource.password=
+spring.datasource.driver=com.mysql.cj.jdbc.Driver
+spring.jpa.properties.hibernate.dialect = org.hibernate.dialect.MySQLDialect
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.properties.hibernate.format_sql=true
+##logging.level.org.springframework.security=DEBUG
+
+spring.mvc.view.prefix: /WEB-INF/jsp/
+spring.mvc.view.suffix: .jsp
+```
+
 ### 
