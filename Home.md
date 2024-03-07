@@ -21,3 +21,21 @@ Welcome to the chatspringboot wiki!
     		<artifactId>spring-boot-starter-security</artifactId>
 		</dependency>
 ```
+
+### enable servlet container
+
+```java
+@SpringBootApplication
+public class ChatspringbootApplication extends SpringBootServletInitializer {
+	
+	protected SpringApplicationBuilder configure(SpringApplicationBuilder application) {
+		return application.sources(ChatspringbootApplication.class);
+	}
+
+	public static void main(String[] args) {
+		SpringApplication.run(ChatspringbootApplication.class, args);
+	}
+}
+```
+
+### 
