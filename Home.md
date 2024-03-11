@@ -4,4 +4,4 @@ A series of documentation for this ChatSpringBoot project.
 
 * user registration ✔️
 * login 
-* real-time chat with websocket
+* real-time chat with websocket 
